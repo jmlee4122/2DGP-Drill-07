@@ -17,14 +17,16 @@ class Grass:
 
 class Boy:
     def __init__(self):
-        pass
+        self.image = load_image('run_animation.png')
+        self.x = random.randint(100, 700)
+        self.frame = random.randint(0, 7)
 
     def draw(self):
-        pass
+        self.image.clip_draw(self.frame * 100, 0, 100, 100, self.x, 90)
 
     def update(self):
-        pass
-    pass
+        self.x += 5
+        self.frame = (self.frame + 1) % 8
 
 class Zombie:
     def __init__(self):
