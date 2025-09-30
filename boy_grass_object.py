@@ -43,7 +43,10 @@ class Zombie:
 
 class Ball:
     def __init__(self):
-        self.image = load_image('ball41x41.png')
+        if random.randint(1, 2) == 1:
+            self.image = load_image('ball21x21.png')
+        else:
+            self.image = load_image('ball41x41.png')
         self.x = random.randint(100, 700)
         self.y = 599
 
