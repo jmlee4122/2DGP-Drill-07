@@ -1,19 +1,51 @@
 from pico2d import *
+
 import random
 
-from pygame.examples.go_over_there import Ball
+# from pygame.examples.go_over_there import Ball
 
 
 class Grass:
-    pass
+    def __init__(self):
+        self.image = load_image('grass.png')
+
+    def draw(self):
+        self.image.draw(400, 30)
+
+    def update(self):
+        pass
 
 class Boy:
+    def __init__(self):
+        pass
+
+    def draw(self):
+        pass
+
+    def update(self):
+        pass
     pass
 
 class Zombie:
+    def __init__(self):
+        pass
+
+    def draw(self):
+        pass
+
+    def update(self):
+        pass
     pass
 
 class Ball:
+    def __init__(self):
+        pass
+
+    def draw(self):
+        pass
+
+    def update(self):
+        pass
     pass
 
 def handle_events():
