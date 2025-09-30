@@ -43,13 +43,15 @@ class Zombie:
 
 class Ball:
     def __init__(self):
-        pass
+        self.image = load_image('ball41x41.png')
+        self.x = random.randint(100, 700)
+        self.y = 599
 
     def draw(self):
-        pass
+        self.image.draw(self.x, self.y)
 
     def update(self):
-        pass
+        self.y -= 5
     pass
 
 def handle_events():
