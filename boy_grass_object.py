@@ -49,15 +49,16 @@ class Ball:
             self.image = load_image('ball41x41.png')
         self.x = random.randint(100, 700)
         self.y = 599
+        self.pace = random.randint(5, 15)
 
     def draw(self):
         self.image.draw(self.x, self.y)
 
     def update(self):
-        if self.y - 5 < 60:
+        if self.y - self.pace < 60:
             self.y = 60
         else:
-            self.y -= 5
+            self.y -= self.pace
 
 def handle_events():
     global running
