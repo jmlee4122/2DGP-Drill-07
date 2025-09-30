@@ -30,14 +30,16 @@ class Boy:
 
 class Zombie:
     def __init__(self):
-        pass
+        self.image = load_image('zombie_run_animation.png')
+        self.x = 0
+        self.frame = random.randint(0, 9)
 
     def draw(self):
-        pass
+        self.image.clip_draw(self.frame * 430, 0, 430, 500, self.x, 150, 200, 200)
 
     def update(self):
-        pass
-    pass
+        self.x += 5
+        self.frame = (self.frame + 1) % 10
 
 class Ball:
     def __init__(self):
