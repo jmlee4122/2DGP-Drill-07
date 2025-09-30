@@ -1,9 +1,20 @@
 from pico2d import *
 import random
 
+from pygame.examples.go_over_there import Ball
 
-# Game object class here
 
+class Grass:
+    pass
+
+class Boy:
+    pass
+
+class Zombie:
+    pass
+
+class Ball:
+    pass
 
 def handle_events():
     global running
@@ -15,7 +26,23 @@ def handle_events():
             running = False
 
 def reset_world():
-    pass
+    global running
+    running = True
+
+    global world
+    world = []
+
+    grass = Grass()  # Grass 도장을 이용해서 grass 객체 생성
+    world.append(grass)
+
+    team = [Boy() for _ in range(11)]
+    world += team
+
+    zombie = Zombie()
+    world.append(zombie)
+
+    ball = [Ball() for _ in range(20)]
+    world += ball
 
 def update_world():
     pass
