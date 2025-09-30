@@ -54,8 +54,10 @@ class Ball:
         self.image.draw(self.x, self.y)
 
     def update(self):
-        self.y -= 5
-    pass
+        if self.y - 5 < 60:
+            self.y = 60
+        else:
+            self.y -= 5
 
 def handle_events():
     global running
