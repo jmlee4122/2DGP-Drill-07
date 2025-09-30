@@ -45,10 +45,14 @@ def reset_world():
     world += ball
 
 def update_world():
-    pass
+    for game_object in world:
+        game_object.update()
 
 def render_world():
-    pass
+    clear_canvas()
+    for game_object in world:
+        game_object.draw()
+    update_canvas()
 
 open_canvas()
 reset_world()
